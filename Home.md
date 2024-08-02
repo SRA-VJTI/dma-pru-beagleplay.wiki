@@ -1,4 +1,6 @@
 Welcome to the dma-pru-beagleplay wiki!
+- [BeaglePlay](https://docs.beagleboard.org/latest/beagleplay.pdf)
+- [Documentation](https://docs.beagleboard.org/latest/boards/beagleplay/)
 - [Git](https://github.com/maciejjo/beaglebone-pru-dma)
 - [Timeline/Project flow](https://elinux.org/BeagleBoard/GSoC/BeagleBone_PRU_DMA#Timeline)
 - [Project flow](https://forum.beagleboard.org/t/beaglebone-pru-dma-weekly-report-thread/28535/6)
@@ -7,4 +9,9 @@ Welcome to the dma-pru-beagleplay wiki!
 - [EDMA architecture](https://www.ti.com/lit/an/spra994/spra994.pdf?ts=1720507979690&ref_url=https%3A%2F%2Fwww.google.com%2F)
 - [Linux Kernel Docs](https://docs.kernel.org/driver-api/basics.html)
 - [How to apply a patch to the Linux stable tree](https://www.youtube.com/watchv=6zUVS4kJtrA&pp=ygUoaG93IHRvIGFwcGx5IGRtYSBwYXRjaCBvbiB0aGUgbGludXggdHJlZQ==)
+- [RemoteProc and RPMsg](https://software-dl.ti.com/processor-sdk-linux/esd/docs/latest/linux/Foundational_Components/PRU-ICSS/Linux_Drivers/RemoteProc_and_RPMsg.html)
+- [PRU SS documentation](https://software-dl.ti.com/processor-sdk-linux/esd/AM62X/latest/exports/docs/common/PRU-ICSS/Overview.html#getting-started-information)
 - [PRU dev and overall architecture](https://software-dl.ti.com/public/hpmp/sitara/building_blocks_for_pru_dev_summary/presentation_content/external_files/Building%20Blocks%20for%20PRU%20Development%20Slides.pdf)
+- [AM62x MCU+ SDK](https://software-dl.ti.com/mcu-plus-sdk/esd/AM62X/09_00_00_19/exports/docs/api_guide_am62x/index.html)
+- [UDMA on AM62x sdk](https://software-dl.ti.com/mcu-plus-sdk/esd/AM62X/09_00_00_19/exports/docs/api_guide_am62x/DRIVERS_UDMA_PAGE.html)
+- [Zephyr SDK](https://docs.zephyrproject.org/latest/index.html)
